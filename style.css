@@ -1,0 +1,67 @@
+.logo {
+    width: 150px;
+}
+ul{
+    display: flex;
+    justify-content: space-between;
+    width: 1000px;
+    align-items: center;
+}
+li{
+    list-style: none;
+    font-size: 30px;
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: aqua;
+    padding: 10px;
+}
+.wallpaper{
+    background-image: url('https://a-static.besthdwallpaper.com/moraine-lake-views-of-forest-and-mountains-reflected-in-the-water-wallpaper-1680x1260-93630_24.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 700px;
+}
+.card img{
+    width: 130px;
+}
+.card h1{
+    color: blue;
+    font-size: 30px;
+}
+.card p{
+    font-size: 25px;
+}
+.card{
+    width: 350px;
+    height: 500px;
+    border: 2px solid black;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 5px 10px 10px black;
+}
+.container{
+    display: flex;
+    flex-direction: row;
+    margin: 20px ;
+    gap: 20px;
+}
+.button{
+    display: flex;
+    justify-content: center;
+}
+button{
+    width: 200px;
+    height: 60px;
+    background: linear-gradient(to right, rgb(6, 255, 118), rgb(72, 157, 255));
+    border: none;
+    color: white;
+    border-radius: 40px;
+}
